@@ -2,7 +2,7 @@
 
 三层圆台基和三重蓝檐，建筑系列风格。
 
-![天坛祈年殿](final_1.png)
+![天坛祈年殿](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 25.6 × 25.6 × 12.6 厘米（宽 × 深 × 高） |
 | 模型 | [temple-of-heaven.mpd](temple-of-heaven.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/temple-AS1opus` |
 
 ## 原始需求
 
@@ -18,10 +17,10 @@
 
 ## 更多角度
 
-![天坛祈年殿](final_2.png)
+![天坛祈年殿](images/02.png)
 
-![天坛祈年殿](final_3.png)
+![天坛祈年殿](images/03.png)
 
-![天坛祈年殿](final_4.png)
+![天坛祈年殿](images/04.png)
 
-![天坛祈年殿](final_5.png)
+![天坛祈年殿](images/05.png)

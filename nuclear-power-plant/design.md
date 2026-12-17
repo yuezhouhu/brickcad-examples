@@ -1,4 +1,4 @@
-> 这是设计完成时的原稿，只改了模型的文件名。文中提到的 `work/build.py` 没有收进这个文件夹。说明书是 `instructions.pdf`。
+> 这是设计完成时的原稿，只改了模型和图片的文件名。文中提到的 `work/build.py` 没有收进这个文件夹。说明书是 `instructions.pdf`。
 
 # 微缩核电站展示模型（乐高建筑系列风格）
 
@@ -25,7 +25,7 @@
 - 整个模型是一个整体，没有零件互相穿插，也没有没对准的连接。所有零件都存在于所用的颜色中。
 - 放在桌上站得稳（倾覆裕量约 148 LDU）。
 - 按说明书的 29 个步骤顺序可以逐块装进去：最后一步完成后的组装检查给出 `in_that_order: true`。
-- 说明书在 `instructions/`（index.html 和 instructions.pdf，每步 3–9 个零件）。效果图是 final_1.png 到 final_4.png。
+- 说明书在 `instructions/`（index.html 和 instructions.pdf，每步 3–9 个零件）。效果图是 images/01.png 到 images/04.png。
 
 ## 没做到或需要说明的地方
 - **冷却塔是直线收窄的圆锥，不是真正的双曲线腰身。** 这个尺寸下乐高没有能做出「先收腰再外扩」曲面的零件。上窄下宽这一条满足：底 8、顶 4 颗粒，顶上一段竖直塔口。
@@ -35,6 +35,6 @@
 
 ## 文件
 - `nuclear-power-plant.mpd`：模型文件
-- `final_1.png` … `final_4.png`：效果图
+- `images/01.png` … `images/04.png`：效果图
 - `instructions/`：拼装说明书
 - `work/build.py`：从零重建整个模型的脚本

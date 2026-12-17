@@ -2,7 +2,7 @@
 
 水池、曲桥、月洞门白墙和亭子。
 
-![江南园林](final_1.png)
+![江南园林](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 25.6 × 25.6 × 13.8 厘米（宽 × 深 × 高） |
 | 模型 | [jiangnan-garden.mpd](jiangnan-garden.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/garden-BQ1opus` |
 
 ## 原始需求
 
@@ -18,8 +17,8 @@
 
 ## 更多角度
 
-![江南园林](final_2.png)
+![江南园林](images/02.png)
 
-![江南园林](final_3.png)
+![江南园林](images/03.png)
 
-![江南园林](final_4.png)
+![江南园林](images/04.png)

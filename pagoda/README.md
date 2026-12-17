@@ -2,7 +2,7 @@
 
 五层八角古塔，飞檐逐层收小，金色塔刹。
 
-![栖霞塔](final_1.png)
+![栖霞塔](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 25.6 × 25.6 × 38.4 厘米（宽 × 深 × 高） |
 | 模型 | [pagoda.mpd](pagoda.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/pagoda-BQ1opus` |
 
 ## 原始需求
 
@@ -18,10 +17,10 @@
 
 ## 更多角度
 
-![栖霞塔](final_2.png)
+![栖霞塔](images/02.png)
 
-![栖霞塔](final_3.png)
+![栖霞塔](images/03.png)
 
-![栖霞塔](final_4.png)
+![栖霞塔](images/04.png)
 
-![栖霞塔](final_5.png)
+![栖霞塔](images/05.png)

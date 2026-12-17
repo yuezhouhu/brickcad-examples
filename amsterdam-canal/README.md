@@ -2,7 +2,7 @@
 
 四栋不同山墙的运河房子、拱桥、自行车和游船。
 
-![阿姆斯特丹运河](final_1.png)
+![阿姆斯特丹运河](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 38.4 × 25.6 × 27.8 厘米（宽 × 深 × 高） |
 | 模型 | [amsterdam-canal.mpd](amsterdam-canal.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/canal-BM1opus` |
 
 ## 原始需求
 
@@ -18,12 +17,12 @@
 
 ## 更多角度
 
-![阿姆斯特丹运河](final_2.png)
+![阿姆斯特丹运河](images/02.png)
 
-![阿姆斯特丹运河](final_3.png)
+![阿姆斯特丹运河](images/03.png)
 
-![阿姆斯特丹运河](final_4.png)
+![阿姆斯特丹运河](images/04.png)
 
-![阿姆斯特丹运河](final_5.png)
+![阿姆斯特丹运河](images/05.png)
 
-![阿姆斯特丹运河](final_6.png)
+![阿姆斯特丹运河](images/06.png)

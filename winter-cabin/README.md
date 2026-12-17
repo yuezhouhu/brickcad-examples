@@ -2,7 +2,7 @@
 
 积雪屋顶、挂雪松树、结冰池塘和滑冰的人。
 
-![冬日木屋](final_1.png)
+![冬日木屋](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 25.6 × 25.6 × 16.0 厘米（宽 × 深 × 高） |
 | 模型 | [winter-cabin.mpd](winter-cabin.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/wintercabin-BK1opus` |
 
 ## 原始需求
 
@@ -18,8 +17,8 @@
 
 ## 更多角度
 
-![冬日木屋](final_2.png)
+![冬日木屋](images/02.png)
 
-![冬日木屋](final_3.png)
+![冬日木屋](images/03.png)
 
-![冬日木屋](final_4.png)
+![冬日木屋](images/04.png)

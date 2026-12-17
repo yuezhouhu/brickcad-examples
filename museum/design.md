@@ -1,4 +1,4 @@
-> 这是设计完成时的原稿，只改了模型的文件名。文中提到的 `instructions/`、`stickers.pdf`、`functions.json` 没有收进这个文件夹。
+> 这是设计完成时的原稿，只改了模型和图片的文件名。文中提到的 `instructions/`、`stickers.pdf`、`functions.json` 没有收进这个文件夹。
 
 # 城市博物馆 MUSEUM — 设计说明
 
@@ -7,7 +7,7 @@
 文件：
 - `museum.mpd`：模型，含搭建步骤；
 - `instructions/`：说明书共 431 步，含 `index.html`、`instructions.pdf`，以及按 1:1 打印的贴纸 `stickers.pdf`；
-- `final_1..8.png`：渲染图；
+- `images/01.png` 到 `images/08.png`：渲染图；
 - `functions.json`。
 
 ## 结构：四个可整体取下的部分 + 底座

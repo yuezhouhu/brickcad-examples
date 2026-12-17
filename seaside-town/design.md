@@ -1,4 +1,4 @@
-> 这是设计完成时的原稿，只改了模型的文件名。文中提到的 `instructions/`、`stickers.pdf` 没有收进这个文件夹。
+> 这是设计完成时的原稿，只改了模型和图片的文件名。文中提到的 `instructions/`、`stickers.pdf` 没有收进这个文件夹。
 
 # 海滨小镇 Seaside Town：设计说明
 
@@ -6,15 +6,15 @@
 
 - 模型文件：`seaside-town.mpd`
 - 渲染图：
-  - `final_1`：正面斜俯视全景
-  - `final_2`：沿街正立面
-  - `final_3`：从东侧看全景
-  - `final_4`：公交站、旅游巴士和彩旗
-  - `final_5`：步行街西段
-  - `final_6`：沙滩、栈桥和灯塔
-  - `final_7` 到 `final_12`：六栋楼的外观（A 到 F）
-  - `final_13` 到 `final_18`：各楼一楼内部（上面各层取下）
-  - `final_19` 到 `final_24`：各楼二楼内部（屋顶取下）
+  - `images/01.png`：正面斜俯视全景
+  - `images/02.png`：沿街正立面
+  - `images/03.png`：从东侧看全景
+  - `images/04.png`：公交站、旅游巴士和彩旗
+  - `images/05.png`：步行街西段
+  - `images/06.png`：沙滩、栈桥和灯塔
+  - `images/07.png` 到 `images/12.png`：六栋楼的外观（A 到 F）
+  - `images/13.png` 到 `images/18.png`：各楼一楼内部（上面各层取下）
+  - `images/19.png` 到 `images/24.png`：各楼二楼内部（屋顶取下）
 - 搭建说明书：`instructions/`
   - `index.html` 和 `instructions.pdf`：3,809 步
   - `stickers.pdf`：按真实尺寸排好的贴纸，可直接打印

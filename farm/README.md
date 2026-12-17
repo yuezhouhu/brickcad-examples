@@ -2,7 +2,7 @@
 
 红谷仓、筒仓、拖拉机、牧场和菜地。
 
-![小农场](final_1.png)
+![小农场](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 38.4 × 25.6 × 19.4 厘米（宽 × 深 × 高） |
 | 模型 | [farm.mpd](farm.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/farm-BM1opus` |
 
 ## 原始需求
 
@@ -18,12 +17,12 @@
 
 ## 更多角度
 
-![小农场](final_2.png)
+![小农场](images/02.png)
 
-![小农场](final_3.png)
+![小农场](images/03.png)
 
-![小农场](final_4.png)
+![小农场](images/04.png)
 
-![小农场](final_5.png)
+![小农场](images/05.png)
 
-![小农场](final_6.png)
+![小农场](images/06.png)

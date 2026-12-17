@@ -2,7 +2,7 @@
 
 新古典柱廊和山花，馆内有恐龙骨架、展柜和画。
 
-![城市博物馆](final_1.png)
+![城市博物馆](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 51.2 × 25.6 × 31.4 厘米（宽 × 深 × 高） |
 | 模型 | [museum.mpd](museum.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/museum-BU1opus` |
 
 ## 原始需求
 
@@ -18,16 +17,16 @@
 
 ## 更多角度
 
-![城市博物馆](final_2.png)
+![城市博物馆](images/02.png)
 
-![城市博物馆](final_3.png)
+![城市博物馆](images/03.png)
 
-![城市博物馆](final_4.png)
+![城市博物馆](images/04.png)
 
-![城市博物馆](final_5.png)
+![城市博物馆](images/05.png)
 
-![城市博物馆](final_6.png)
+![城市博物馆](images/06.png)
 
-![城市博物馆](final_7.png)
+![城市博物馆](images/07.png)
 
-![城市博物馆](final_8.png)
+![城市博物馆](images/08.png)

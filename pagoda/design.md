@@ -1,4 +1,4 @@
-> 这是设计完成时的原稿，只改了模型的文件名。文中提到的 `instructions/`、`stickers.pdf`、`functions.json` 没有收进这个文件夹。
+> 这是设计完成时的原稿，只改了模型和图片的文件名。文中提到的 `instructions/`、`stickers.pdf`、`functions.json` 没有收进这个文件夹。
 
 # 栖霞塔 —— 五层八角木塔乐高展示模型
 
@@ -46,6 +46,6 @@
 ## 文件
 
 - `pagoda.mpd`：模型文件。
-- `final_1.png` 到 `final_5.png`：渲染图，分别是正面三分之四、背面三分之四、正面低角度、俯视，以及门、匾额和人仔的近景。
+- `images/01.png` 到 `images/05.png`：渲染图，分别是正面三分之四、背面三分之四、正面低角度、俯视，以及门、匾额和人仔的近景。
 - `instructions/`：拼装说明书（HTML、PDF 和贴纸页）。
 - `functions.json`：空列表，因为没有机构。

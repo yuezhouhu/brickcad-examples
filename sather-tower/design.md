@@ -1,8 +1,8 @@
-> 这是设计完成时的原稿，只改了模型的文件名。文中提到的 `instructions/`、`stickers.pdf` 没有收进这个文件夹。
+> 这是设计完成时的原稿，只改了模型和图片的文件名。文中提到的 `instructions/`、`stickers.pdf` 没有收进这个文件夹。
 
 # 伯克利钟楼（Sather Tower）· 建筑组风格微缩模型
 
-![正面左前方](render_1.png)
+![正面左前方](images/01.png)
 
 ## 一、做了什么
 
@@ -15,10 +15,10 @@
 | 文件 | 内容 |
 |---|---|
 | `sather-tower.mpd` | 模型（brickcad 保存，含名牌贴纸） |
-| `render_1.png` / `render_2.png` | 左前、右后两个四分之三视角 |
-| `render_3.png` | 上部特写：钟面、拱形钟楼、金字塔顶 |
-| `render_4.png` | 底座与名牌特写 |
-| `render_5.png` | 正立面，用来对照比例 |
+| `images/01.png` / `images/02.png` | 左前、右后两个四分之三视角 |
+| `images/03.png` | 上部特写：钟面、拱形钟楼、金字塔顶 |
+| `images/04.png` | 底座与名牌特写 |
+| `images/05.png` | 正立面，用来对照比例 |
 | `instructions/` | 34 步搭建说明（PDF + HTML） |
 | `stickers.pdf` | 名牌贴纸，按真实尺寸排版，可直接打印 |
 

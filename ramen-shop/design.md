@@ -1,4 +1,4 @@
-> 这是设计完成时的原稿，只改了模型的文件名。文中提到的 `instructions/`、`stickers.pdf`、`functions.json` 没有收进这个文件夹。
+> 这是设计完成时的原稿，只改了模型和图片的文件名。文中提到的 `instructions/`、`stickers.pdf`、`functions.json` 没有收进这个文件夹。
 
 # 日式拉面店 · 展示模型 设计说明
 
@@ -63,11 +63,11 @@
 | 文件 | 内容 |
 |---|---|
 | `ramen-shop.mpd` | 模型本身，LDraw 格式，可用 Studio 或 LDCad 打开 |
-| `final_1.png` | 正面 3/4 视角 |
-| `final_2.png` | 正面 |
-| `final_3.png` | 背面和后院 |
-| `final_4.png` | 取下屋顶后的二楼 |
-| `final_5.png` | 取下屋顶和二楼后的一楼吧台与厨房 |
-| `final_6.png` | 从背面看一楼 |
+| `images/01.png` | 正面 3/4 视角 |
+| `images/02.png` | 正面 |
+| `images/03.png` | 背面和后院 |
+| `images/04.png` | 取下屋顶后的二楼 |
+| `images/05.png` | 取下屋顶和二楼后的一楼吧台与厨房 |
+| `images/06.png` | 从背面看一楼 |
 | `instructions/` | 搭建说明：`index.html`、`instructions.pdf`、`stickers.pdf`、`steps.json` |
 | `functions.json` | 两个“取下”功能 |

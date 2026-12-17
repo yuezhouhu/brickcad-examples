@@ -2,7 +2,7 @@
 
 两面敞开的两层书店，书架顶到天花板。
 
-![书店剖面](final_1.png)
+![书店剖面](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 25.6 × 25.6 × 17.4 厘米（宽 × 深 × 高） |
 | 模型 | [bookshop.mpd](bookshop.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/bookshop-BM1opus` |
 
 ## 原始需求
 
@@ -18,12 +17,12 @@
 
 ## 更多角度
 
-![书店剖面](final_2.png)
+![书店剖面](images/02.png)
 
-![书店剖面](final_3.png)
+![书店剖面](images/03.png)
 
-![书店剖面](final_4.png)
+![书店剖面](images/04.png)
 
-![书店剖面](final_5.png)
+![书店剖面](images/05.png)
 
-![书店剖面](final_6.png)
+![书店剖面](images/06.png)

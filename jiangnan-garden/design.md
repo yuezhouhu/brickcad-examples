@@ -1,4 +1,4 @@
-> 这是设计完成时的原稿，只改了模型的文件名。文中提到的 `instructions/`、`stickers.pdf`、`functions.json` 没有收进这个文件夹。
+> 这是设计完成时的原稿，只改了模型和图片的文件名。文中提到的 `instructions/`、`stickers.pdf`、`functions.json` 没有收进这个文件夹。
 
 # 江南园林小景 · 设计说明
 
@@ -65,7 +65,7 @@
 
 ## 文件
 - `jiangnan-garden.mpd`：模型
-- `final_1.png` … `final_4.png`：右前、左前、正面低角度、俯视四个角度的渲染
+- `images/01.png` … `images/04.png`：右前、左前、正面低角度、俯视四个角度的渲染
 - `instructions/`：拼装说明书，165 步
   - `index.html` 和 `instructions.pdf`：说明书本身
   - `stickers.pdf`：贴纸，按实际大小打印

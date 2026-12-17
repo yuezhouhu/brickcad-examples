@@ -2,7 +2,7 @@
 
 六栋建筑面朝大海，有沙滩、木栈桥、灯塔和旅游巴士；六个智能体各搭一栋，再合成一个场景。
 
-![海滨小镇](final_1.png)
+![海滨小镇](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 153.6 × 102.4 × 43.4 厘米（宽 × 深 × 高） |
 | 模型 | [seaside-town.mpd](seaside-town.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/seasidetown-BY1opus` |
 
 ## 原始需求
 
@@ -20,92 +19,92 @@
 
 **沿街正立面**
 
-![海滨小镇](final_2.png)
+![海滨小镇](images/02.png)
 
 **从东侧看全景**
 
-![海滨小镇](final_3.png)
+![海滨小镇](images/03.png)
 
 **公交站、旅游巴士和彩旗**
 
-![海滨小镇](final_4.png)
+![海滨小镇](images/04.png)
 
 **步行街西段**
 
-![海滨小镇](final_5.png)
+![海滨小镇](images/05.png)
 
 **沙滩、栈桥和灯塔**
 
-![海滨小镇](final_6.png)
+![海滨小镇](images/06.png)
 
 **救生站：外观**
 
-![海滨小镇](final_7.png)
+![海滨小镇](images/07.png)
 
 **海鲜餐厅：外观**
 
-![海滨小镇](final_8.png)
+![海滨小镇](images/08.png)
 
 **海风旅馆：外观**
 
-![海滨小镇](final_9.png)
+![海滨小镇](images/09.png)
 
 **邮局：外观**
 
-![海滨小镇](final_10.png)
+![海滨小镇](images/10.png)
 
 **书店咖啡馆：外观**
 
-![海滨小镇](final_11.png)
+![海滨小镇](images/11.png)
 
 **冰淇淋店：外观**
 
-![海滨小镇](final_12.png)
+![海滨小镇](images/12.png)
 
 **救生站：一楼内部**
 
-![海滨小镇](final_13.png)
+![海滨小镇](images/13.png)
 
 **海鲜餐厅：一楼内部**
 
-![海滨小镇](final_14.png)
+![海滨小镇](images/14.png)
 
 **海风旅馆：一楼内部**
 
-![海滨小镇](final_15.png)
+![海滨小镇](images/15.png)
 
 **邮局：一楼内部**
 
-![海滨小镇](final_16.png)
+![海滨小镇](images/16.png)
 
 **书店咖啡馆：一楼内部**
 
-![海滨小镇](final_17.png)
+![海滨小镇](images/17.png)
 
 **冰淇淋店：一楼内部**
 
-![海滨小镇](final_18.png)
+![海滨小镇](images/18.png)
 
 **救生站：二楼内部**
 
-![海滨小镇](final_19.png)
+![海滨小镇](images/19.png)
 
 **海鲜餐厅：二楼内部**
 
-![海滨小镇](final_20.png)
+![海滨小镇](images/20.png)
 
 **海风旅馆：二楼内部**
 
-![海滨小镇](final_21.png)
+![海滨小镇](images/21.png)
 
 **邮局：二楼内部**
 
-![海滨小镇](final_22.png)
+![海滨小镇](images/22.png)
 
 **书店咖啡馆：二楼内部**
 
-![海滨小镇](final_23.png)
+![海滨小镇](images/23.png)
 
 **冰淇淋店：二楼内部**
 
-![海滨小镇](final_24.png)
+![海滨小镇](images/24.png)

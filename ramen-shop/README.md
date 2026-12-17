@@ -2,7 +2,7 @@
 
 木结构两层小店，有布帘、红灯笼、吧台和二楼住处。
 
-![日式拉面店](final_1.png)
+![日式拉面店](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 25.6 × 25.6 × 17.4 厘米（宽 × 深 × 高） |
 | 模型 | [ramen-shop.mpd](ramen-shop.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/ramenshop-BO1opus` |
 
 ## 原始需求
 
@@ -18,12 +17,12 @@
 
 ## 更多角度
 
-![日式拉面店](final_2.png)
+![日式拉面店](images/02.png)
 
-![日式拉面店](final_3.png)
+![日式拉面店](images/03.png)
 
-![日式拉面店](final_4.png)
+![日式拉面店](images/04.png)
 
-![日式拉面店](final_5.png)
+![日式拉面店](images/05.png)
 
-![日式拉面店](final_6.png)
+![日式拉面店](images/06.png)

@@ -1,9 +1,9 @@
-> 这是设计完成时的原稿，只改了模型的文件名。文中提到的 `instructions/`、`functions.json` 没有收进这个文件夹。
+> 这是设计完成时的原稿，只改了模型和图片的文件名。文中提到的 `instructions/`、`functions.json` 没有收进这个文件夹。
 
 # 转角咖啡馆 · Corner Café（街景 Modular 风格转角建筑）
 
 文件：`corner-cafe.mpd`（主模型 + 子模型 `floor2.ldr`、`floor3.ldr`、`roof.ldr`）。
-- 渲染图：`final_1.png`（街角正面）、`final_2.png`（侧街和背面）、`final_3.png`（去掉屋顶看画室）、`final_4.png`（再去掉三楼看书店）、`final_5.png`（再去掉二楼看咖啡馆）。
+- 渲染图：`images/01.png`（街角正面）、`images/02.png`（侧街和背面）、`images/03.png`（去掉屋顶看画室）、`images/04.png`（再去掉三楼看书店）、`images/05.png`（再去掉二楼看咖啡馆）。
 - 拼搭说明书：`instructions/`（index.html + instructions.pdf，303 页）。
 
 ## 做了什么

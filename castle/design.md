@@ -1,8 +1,8 @@
-> 这是设计完成时的原稿，只改了模型的文件名。文中提到的 `instructions/`、`stickers.pdf`、`functions.json` 没有收进这个文件夹。
+> 这是设计完成时的原稿，只改了模型和图片的文件名。文中提到的 `instructions/`、`stickers.pdf`、`functions.json` 没有收进这个文件夹。
 
 # 狮鹫堡 GRIFFIN — LEGO 中世纪城堡展示模型（小人仔比例）
 
-文件：`castle.mpd`（LDraw MPD，含 4 个主堡子模型）· 渲染图 `final_1.png` … `final_8.png` · 拼搭说明 `instructions/`（`instructions.pdf`、`index.html`、`stickers.pdf`）· 功能表 `functions.json`
+文件：`castle.mpd`（LDraw MPD，含 4 个主堡子模型）· 渲染图 `images/01.png` … `images/08.png` · 拼搭说明 `instructions/`（`instructions.pdf`、`index.html`、`stickers.pdf`）· 功能表 `functions.json`
 
 ## 1. 规模与零件
 
@@ -66,7 +66,7 @@
 
 ### 屋顶与楼层取下（`functions.json` 第 2 行：`p2137`）
 
-主堡按楼层拆成子模型，每层用 48 个颗粒压在下一层上。`lift_off(["p2137","p2136","p2135"])` 的结果：屋顶、卧室层、王座厅层都能**依次笔直向上取下**（all_lift_off = true）。效果见 `final_4.png`（王座厅）和 `final_5.png`（卧室）。
+主堡按楼层拆成子模型，每层用 48 个颗粒压在下一层上。`lift_off(["p2137","p2136","p2135"])` 的结果：屋顶、卧室层、王座厅层都能**依次笔直向上取下**（all_lift_off = true）。效果见 `images/04.png`（王座厅）和 `images/05.png`（卧室）。
 
 ## 4. 验证（都在最终的 `castle.mpd` 上跑过）
 
@@ -76,17 +76,17 @@
 | `review()` | `must_fix` 为空；尺寸 64.0×64.0 颗粒；能站稳；按给定顺序可以拼起来 |
 | `physics()` | 站立 true，没有漂浮件，没有倾倒 |
 | `travel("p389")` | 一端停在 −6840°（链条已收到头，吊桥 80.1°，两链全程绷紧）；另一端 + 方向无止点（吊桥落在堤道上，链条松弛）；蜗杆自锁 |
-| `drive("p389", −6840, apply)` | 到位（reached = true），升起后的状态见 `final_7.png` |
+| `drive("p389", −6840, apply)` | 到位（reached = true），升起后的状态见 `images/07.png` |
 | `lift_off` | 屋顶和两层楼都能取下 |
 | `assembly_check()` | `in_that_order: true`：按说明书的步骤顺序，每个零件都能推入到位 |
 | `bom()` | 3567 零件 + 1 贴纸；颜色都真实存在 |
-| 渲染 | `final_1` 正面、`final_2` 背面、`final_3` 俯视、`final_4` 王座厅、`final_5` 卧室、`final_6` 城门（桥放下）、`final_7` 城门（桥升起）、`final_8` 绞盘与齿轮透视 |
+| 渲染 | `images/01.png` 正面、`images/02.png` 背面、`images/03.png` 俯视、`images/04.png` 王座厅、`images/05.png` 卧室、`images/06.png` 城门（桥放下）、`images/07.png` 城门（桥升起）、`images/08.png` 绞盘与齿轮透视 |
 
 拼搭说明：`plan_steps(max_parts=12)` 共分 333 步。说明书含 PDF、HTML，以及吊桥链长度页和贴纸打印页。
 
 ## 5. 没做到或做了妥协的地方，以及原因
 
-1. **吊桥最高升到约 80°，不是 90°**：链条从导轮拉到桥端，桥快竖直时链几乎贴着桥面，再收就没有提升力，链也已收到头。80° 已经挡住城门拱（见 `final_7.png`）。
+1. **吊桥最高升到约 80°，不是 90°**：链条从导轮拉到桥端，桥快竖直时链几乎贴着桥面，再收就没有提升力，链也已收到头。80° 已经挡住城门拱（见 `images/07.png`）。
 2. **铁闸门是固定的**（挂在升起位置）：需求只要求“有一道铁闸门”，没有要求能动。绞盘室和门洞顶板的开槽已经被吊桥链和齿轮占用，第二套升降机构会和吊桥链抢位置，所以优先保证吊桥。闸门底边离门洞地面 14 块板高，小人仔可以通过。
 3. **骑士没有骑在马上**：brickcad 报告马鞍 4491a/4491b 在 4493c01 马背上的所有安装位都和马体碰撞；小人仔直接坐上去也有 8 LDU 碰撞。所以骑士改为站在马旁牵马。
 4. **两匹马都是黑色**：4493c01 按零件目录只出过 Black。

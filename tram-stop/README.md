@@ -2,7 +2,7 @@
 
 电车、站台、小吃亭、红绿灯和骑车的人。
 
-![有轨电车站](final_1.png)
+![有轨电车站](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 39.1 × 25.6 × 13.7 厘米（宽 × 深 × 高） |
 | 模型 | [tram-stop.mpd](tram-stop.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/tramstop-BQ1opus` |
 
 ## 原始需求
 
@@ -18,12 +17,12 @@
 
 ## 更多角度
 
-![有轨电车站](final_2.png)
+![有轨电车站](images/02.png)
 
-![有轨电车站](final_3.png)
+![有轨电车站](images/03.png)
 
-![有轨电车站](final_4.png)
+![有轨电车站](images/04.png)
 
-![有轨电车站](final_5.png)
+![有轨电车站](images/05.png)
 
-![有轨电车站](final_6.png)
+![有轨电车站](images/06.png)

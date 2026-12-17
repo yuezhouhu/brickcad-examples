@@ -1,8 +1,8 @@
-> 这是设计完成时的原稿，只改了模型的文件名。文中提到的 `instructions/`、`functions.json` 没有收进这个文件夹。
+> 这是设计完成时的原稿，只改了模型和图片的文件名。文中提到的 `instructions/`、`functions.json` 没有收进这个文件夹。
 
 # 阿姆斯特丹运河街景 — 设计说明
 
-**文件**：`amsterdam-canal.mpd`（模型，含子模型 `boat.ldr`），`final_1.png` … `final_6.png`（渲染图），`instructions/`（166 步搭建说明，`index.html` + `instructions.pdf`），`functions.json`。
+**文件**：`amsterdam-canal.mpd`（模型，含子模型 `boat.ldr`），`images/01.png` … `images/06.png`（渲染图），`instructions/`（166 步搭建说明，`index.html` + `instructions.pdf`），`functions.json`。
 
 ## 做了什么
 
@@ -35,7 +35,7 @@
 
 模型里只有一个要求的功能：**游船可以整个拿起来**。船身放在光滑的水面平滑砖上，不与任何零件连接，所以抓住船身直接往上提，整条船（船身、长凳、两个小人）就会一起离开水面。
 
-`take_out` 的检查结果是“直接向上取出，其余零件都不用动”。`final_6.png` 展示的就是船被提起后的样子。
+`take_out` 的检查结果是“直接向上取出，其余零件都不用动”。`images/06.png` 展示的就是船被提起后的样子。
 
 另外，四扇门可以在门框上转动打开。
 

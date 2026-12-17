@@ -2,7 +2,7 @@
 
 一楼咖啡馆、二楼书店、三楼画室，每层可以取下。
 
-![转角咖啡馆书店](final_1.png)
+![转角咖啡馆书店](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 25.6 × 25.6 × 27.8 厘米（宽 × 深 × 高） |
 | 模型 | [corner-cafe.mpd](corner-cafe.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/modular-BQ1opus` |
 
 ## 原始需求
 
@@ -18,10 +17,10 @@
 
 ## 更多角度
 
-![转角咖啡馆书店](final_2.png)
+![转角咖啡馆书店](images/02.png)
 
-![转角咖啡馆书店](final_3.png)
+![转角咖啡馆书店](images/03.png)
 
-![转角咖啡馆书店](final_4.png)
+![转角咖啡馆书店](images/04.png)
 
-![转角咖啡馆书店](final_5.png)
+![转角咖啡馆书店](images/05.png)

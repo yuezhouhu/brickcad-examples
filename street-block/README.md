@@ -2,7 +2,7 @@
 
 面包房、玩具店、公寓楼三栋连成一条街，楼层可以取下。
 
-![街区](final_1.png)
+![街区](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 76.8 × 38.4 × 34.9 厘米（宽 × 深 × 高） |
 | 模型 | [street-block.mpd](street-block.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/streetblock-BS1opus` |
 
 ## 原始需求
 
@@ -18,16 +17,16 @@
 
 ## 更多角度
 
-![街区](final_2.png)
+![街区](images/02.png)
 
-![街区](final_3.png)
+![街区](images/03.png)
 
-![街区](final_4.png)
+![街区](images/04.png)
 
-![街区](final_5.png)
+![街区](images/05.png)
 
-![街区](final_6.png)
+![街区](images/06.png)
 
-![街区](final_7.png)
+![街区](images/07.png)
 
-![街区](final_8.png)
+![街区](images/08.png)

@@ -1,8 +1,8 @@
-> 这是设计完成时的原稿，只改了模型的文件名。文中提到的 `instructions/`、`functions.json` 没有收进这个文件夹。
+> 这是设计完成时的原稿，只改了模型和图片的文件名。文中提到的 `instructions/`、`functions.json` 没有收进这个文件夹。
 
 # 冬日雪景小木屋：设计说明
 
-文件：`winter-cabin.mpd`（模型），`final_1.png` 至 `final_4.png`（渲染图，`final_3` 是取下屋顶后的屋内），`instructions/`（141 页拼装说明，有 `index.html` 和 `instructions.pdf`），`functions.json`。
+文件：`winter-cabin.mpd`（模型），`images/01.png` 至 `images/04.png`（渲染图，`images/03.png` 是取下屋顶后的屋内），`instructions/`（141 页拼装说明，有 `index.html` 和 `instructions.pdf`），`functions.json`。
 
 ## 做了什么
 

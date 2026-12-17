@@ -2,7 +2,7 @@
 
 反应堆、汽轮机厂房、冷却塔和红白烟囱。
 
-![微缩核电站](final_1.png)
+![微缩核电站](images/01.png)
 
 | | |
 |---|---|
@@ -11,7 +11,6 @@
 | 模型 | [nuclear-power-plant.mpd](nuclear-power-plant.mpd) |
 | 说明书 | [instructions.pdf](instructions.pdf) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/powerplant-AR1opus` |
 
 ## 原始需求
 
@@ -19,8 +18,8 @@
 
 ## 更多角度
 
-![微缩核电站](final_2.png)
+![微缩核电站](images/02.png)
 
-![微缩核电站](final_3.png)
+![微缩核电站](images/03.png)
 
-![微缩核电站](final_4.png)
+![微缩核电站](images/04.png)

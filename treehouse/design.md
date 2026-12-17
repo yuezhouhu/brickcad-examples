@@ -1,8 +1,8 @@
-> 这是设计完成时的原稿，只改了模型的文件名。文中提到的 `instructions/`、`functions.json` 没有收进这个文件夹。
+> 这是设计完成时的原稿，只改了模型和图片的文件名。文中提到的 `instructions/`、`functions.json` 没有收进这个文件夹。
 
 # 乐高树屋展示模型 — 设计说明
 
-文件：`treehouse.mpd`（主模型 `treehouse.ldr` + 可取下的屋顶子模型 `roof1.ldr`），渲染图 `final_1.png` – `final_6.png`，拼装说明 `instructions/`（index.html 和 instructions.pdf），可动功能列表 `functions.json`。
+文件：`treehouse.mpd`（主模型 `treehouse.ldr` + 可取下的屋顶子模型 `roof1.ldr`），渲染图 `images/01.png` – `images/06.png`，拼装说明 `instructions/`（index.html 和 instructions.pdf），可动功能列表 `functions.json`。
 
 ## 做了什么
 

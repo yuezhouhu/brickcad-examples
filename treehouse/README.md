@@ -2,7 +2,7 @@
 
 弯曲树干上三间小木屋，用吊桥和楼梯相连。
 
-![树屋](final_1.png)
+![树屋](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 25.7 × 25.8 × 28.1 厘米（宽 × 深 × 高） |
 | 模型 | [treehouse.mpd](treehouse.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/treehouse-BM1opus` |
 
 ## 原始需求
 
@@ -18,12 +17,12 @@
 
 ## 更多角度
 
-![树屋](final_2.png)
+![树屋](images/02.png)
 
-![树屋](final_3.png)
+![树屋](images/03.png)
 
-![树屋](final_4.png)
+![树屋](images/04.png)
 
-![树屋](final_5.png)
+![树屋](images/05.png)
 
-![树屋](final_6.png)
+![树屋](images/06.png)

@@ -2,7 +2,7 @@
 
 7 号水塔、道岔、侧线和货车车厢。
 
-![铁路水塔](final_1.png)
+![铁路水塔](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 39.1 × 25.6 × 24.3 厘米（宽 × 深 × 高） |
 | 模型 | [water-tower.mpd](water-tower.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/watertower-BQ1opus` |
 
 ## 原始需求
 
@@ -18,10 +17,10 @@
 
 ## 更多角度
 
-![铁路水塔](final_2.png)
+![铁路水塔](images/02.png)
 
-![铁路水塔](final_3.png)
+![铁路水塔](images/03.png)
 
-![铁路水塔](final_4.png)
+![铁路水塔](images/04.png)
 
-![铁路水塔](final_5.png)
+![铁路水塔](images/05.png)

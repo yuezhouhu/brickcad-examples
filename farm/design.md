@@ -1,8 +1,8 @@
-> 这是设计完成时的原稿，只改了模型的文件名。文中提到的 `instructions/`、`functions.json` 没有收进这个文件夹。
+> 这是设计完成时的原稿，只改了模型和图片的文件名。文中提到的 `instructions/`、`functions.json` 没有收进这个文件夹。
 
 # 乐高城市风格小农场 —— 设计说明
 
-文件：`farm.mpd`（模型）、`final_1.png` … `final_6.png`（效果图，`final_5` 是开门状态，`final_6` 是拖拉机特写）、
+文件：`farm.mpd`（模型）、`images/01.png` … `images/06.png`（效果图，`images/05.png` 是开门状态，`images/06.png` 是拖拉机特写）、
 `instructions/index.html`（搭建说明书，另有 PDF）、`functions.json`（可动功能）。
 
 ## 做了什么

@@ -2,7 +2,7 @@
 
 四角塔楼、护城河和手摇吊桥，主堡里有王座厅和卧室。
 
-![中世纪城堡](final_1.png)
+![中世纪城堡](images/01.png)
 
 | | |
 |---|---|
@@ -10,7 +10,6 @@
 | 尺寸 | 51.2 × 51.2 × 22.5 厘米（宽 × 深 × 高） |
 | 模型 | [castle.mpd](castle.mpd) |
 | 设计说明 | [design.md](design.md) |
-| 来源 | brickcad 仓库 `research/dogfood/stageL/castle-BS1opus` |
 
 ## 原始需求
 
@@ -18,16 +17,16 @@
 
 ## 更多角度
 
-![中世纪城堡](final_2.png)
+![中世纪城堡](images/02.png)
 
-![中世纪城堡](final_3.png)
+![中世纪城堡](images/03.png)
 
-![中世纪城堡](final_4.png)
+![中世纪城堡](images/04.png)
 
-![中世纪城堡](final_5.png)
+![中世纪城堡](images/05.png)
 
-![中世纪城堡](final_6.png)
+![中世纪城堡](images/06.png)
 
-![中世纪城堡](final_7.png)
+![中世纪城堡](images/07.png)
 
-![中世纪城堡](final_8.png)
+![中世纪城堡](images/08.png)
