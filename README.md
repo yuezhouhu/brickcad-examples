@@ -78,6 +78,14 @@ brickcad studio castle/castle.mpd
 
 尺寸都是宽 × 深 × 高。招牌和名牌上的字是自己打印的贴纸，不是现成的印刷零件。
 
+## 许可证
+
+© 2026 Yuezhou Hu。模型、效果图和说明文字按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 许可：可以自由使用、修改和分享，商用也可以，只要注明出处并说明改了什么。全文见 [LICENSE](LICENSE)。
+
+署名可以这样写：“模型来自 [brickcad-examples](https://github.com/yuezhouhu/brickcad-examples)，作者 Yuezhou Hu，CC BY 4.0”。
+
+这份许可不包括下面列出的第三方数据、商标和名称。
+
 ## 来源和声明
 
 - 零件数据来自 [LDraw](https://www.ldraw.org/)。
